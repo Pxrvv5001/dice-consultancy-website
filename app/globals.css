@@ -1,0 +1,212 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Manrope Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --font-manrope: 'Manrope', sans-serif;
+  
+  /* Brand Colors */
+  --primary-navy: #09264B;
+  --deep-navy: #071B35;
+  --primary-blue: #0876D1;
+  --electric-blue: #168DE2;
+  --light-blue: #EAF4FC;
+  --bg-grey: #F5F7FA;
+  --text-grey: #5E6B7A;
+  --border-grey: #E2E8F0;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-manrope);
+  color: var(--deep-navy);
+  background-color: #FFFFFF;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-grey);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-blue);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--electric-blue);
+}
+
+/* Focus Visible Styles for Accessibility */
+:focus-visible {
+  outline: 2px solid var(--primary-blue);
+  outline-offset: 2px;
+}
+
+/* Skip to Main Content Link */
+.skip-to-main {
+  position: absolute;
+  left: -9999px;
+  z-index: 999;
+  padding: 1rem;
+  background-color: var(--primary-blue);
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.skip-to-main:focus {
+  left: 50%;
+  transform: translateX(-50%);
+  top: 1rem;
+}
+
+/* Custom Utilities */
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .section-padding {
+    @apply py-16 md:py-24 lg:py-32;
+  }
+  
+  .container-padding {
+    @apply px-4 sm:px-6 lg:px-8;
+  }
+  
+  .max-width-container {
+    @apply max-w-7xl mx-auto;
+  }
+}
+
+/* Button Styles */
+@layer components {
+  .btn-primary {
+    @apply bg-primary-blue text-white font-semibold px-6 py-3 rounded-md transition-all duration-200 hover:bg-electric-blue focus:ring-2 focus:ring-primary-blue focus:ring-offset-2 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  
+  .btn-secondary {
+    @apply bg-transparent border-2 border-primary-blue text-primary-blue font-semibold px-6 py-3 rounded-md transition-all duration-200 hover:bg-primary-blue hover:text-white focus:ring-2 focus:ring-primary-blue focus:ring-offset-2;
+  }
+  
+  .btn-text {
+    @apply text-primary-blue font-semibold hover:text-electric-blue transition-colors duration-200 underline-offset-4 hover:underline;
+  }
+}
+
+/* Form Styles */
+@layer components {
+  .input-field {
+    @apply w-full px-4 py-3 border border-border-grey rounded-md focus:border-primary-blue focus:ring-2 focus:ring-primary-blue/20 outline-none transition-all duration-200;
+  }
+  
+  .input-error {
+    @apply border-red-500 focus:border-red-500 focus:ring-red-500/20;
+  }
+  
+  .label {
+    @apply block text-sm font-medium text-deep-navy mb-2;
+  }
+  
+  .error-message {
+    @apply text-red-600 text-sm mt-1;
+  }
+}
+
+/* Card Styles */
+@layer components {
+  .card {
+    @apply bg-white border border-border-grey rounded-lg p-6 shadow-sm transition-all duration-300 hover:shadow-md;
+  }
+  
+  .service-card {
+    @apply bg-white border border-border-grey rounded-lg overflow-hidden transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+}
+
+/* Typography Styles */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--primary-navy);
+}
+
+h1 {
+  @apply text-4xl md:text-5xl lg:text-6xl;
+}
+
+h2 {
+  @apply text-3xl md:text-4xl lg:text-5xl;
+}
+
+h3 {
+  @apply text-2xl md:text-3xl lg:text-4xl;
+}
+
+h4 {
+  @apply text-xl md:text-2xl lg:text-3xl;
+}
+
+h5 {
+  @apply text-lg md:text-xl lg:text-2xl;
+}
+
+h6 {
+  @apply text-base md:text-lg lg:text-xl;
+}
+
+p {
+  @apply text-base md:text-lg;
+  color: var(--text-grey);
+  line-height: 1.7;
+}
+
+/* Link Styles */
+a {
+  @apply transition-colors duration-200;
+}
+
+/* Selection Styles */
+::selection {
+  background-color: var(--light-blue);
+  color: var(--primary-navy);
+}
+
+/* Image Styles */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
