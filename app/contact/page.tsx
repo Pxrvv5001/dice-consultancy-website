@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, FormEvent, ChangeEvent } from 'react';
-import { Metadata } from 'next';
 import PageHero from '@/components/shared/PageHero';
 import { siteConfig } from '@/config/site';
 import { capabilities } from '@/data/capabilities';
@@ -125,7 +124,7 @@ export default function ContactPage() {
                       {siteConfig.email}
                     </a>
                     <p className="text-sm text-text-grey mt-1">
-                      We'll respond within 24-48 business hours
+                      We&apos;ll respond within 24-48 business hours
                     </p>
                   </div>
                 </div>

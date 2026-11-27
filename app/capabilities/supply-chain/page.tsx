@@ -5,7 +5,7 @@ import SectionHeading from '@/components/shared/SectionHeading';
 import CTASection from '@/components/shared/CTASection';
 import Breadcrumbs from '@/components/shared/Breadcrumbs';
 import { getCapabilityBySlug, getRelatedCapabilities } from '@/data/capabilities';
-import { Package, Box, Zap } from 'lucide-react';
+import { Package, Zap } from 'lucide-react';
 
 const capability = getCapabilityBySlug('supply-chain')!;
 const relatedCapabilities = getRelatedCapabilities('supply-chain');

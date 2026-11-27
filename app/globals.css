@@ -2,12 +2,7 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Manrope Font Import */
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
-
 :root {
-  --font-manrope: 'Manrope', sans-serif;
-  
   /* Brand Colors */
   --primary-navy: #09264B;
   --deep-navy: #071B35;
@@ -19,18 +14,12 @@
   --border-grey: #E2E8F0;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
 html {
   scroll-behavior: smooth;
 }
 
 body {
-  font-family: var(--font-manrope);
+  font-family: var(--font-manrope), system-ui, sans-serif;
   color: var(--deep-navy);
   background-color: #FFFFFF;
   line-height: 1.6;
@@ -209,4 +198,97 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+}
+
+/* ===== Site Loader ===== */
+.site-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  opacity: 1;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+  /* Failsafe: fades out by itself if JavaScript never runs */
+  animation: loader-failsafe 0.5s ease 4s forwards;
+}
+
+.site-loader--hiding {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader-seen .site-loader {
+  display: none;
+}
+
+.site-loader__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.75rem;
+  padding: 0 1.5rem;
+  width: 100%;
+  max-width: 28rem;
+}
+
+.site-loader__logo {
+  width: min(20rem, 80vw);
+  height: auto;
+  animation: loader-logo-in 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.site-loader__track {
+  width: min(12rem, 55vw);
+  height: 3px;
+  overflow: hidden;
+  border-radius: 9999px;
+  background: var(--light-blue);
+}
+
+.site-loader__bar {
+  height: 100%;
+  width: 100%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, var(--primary-blue), var(--electric-blue));
+  transform-origin: left center;
+  animation: loader-progress 1.4s cubic-bezier(0.4, 0, 0.2, 1) forwards;
+}
+
+@keyframes loader-logo-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes loader-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes loader-failsafe {
+  to {
+    opacity: 0;
+    visibility: hidden;
+  }
+}
+
+/* Dark sections: headings and paragraphs inherit the section text color.
+   :where() keeps specificity at element level, so utility classes
+   such as text-electric-blue or text-gray-300 on the element still win. */
+:where(.text-white) h1,
+:where(.text-white) h2,
+:where(.text-white) h3,
+:where(.text-white) h4,
+:where(.text-white) h5,
+:where(.text-white) h6,
+:where(.text-white) p {
+  color: inherit;
 }

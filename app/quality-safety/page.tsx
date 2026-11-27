@@ -3,6 +3,7 @@ import PageHero from '@/components/shared/PageHero';
 import SectionHeading from '@/components/shared/SectionHeading';
 import CTASection from '@/components/shared/CTASection';
 import { companyInfo } from '@/data/company';
+import type { LucideIcon } from 'lucide-react';
 import { Shield, Award, Clock, Users, Lightbulb, FileCheck, AlertTriangle, CheckCircle2 } from 'lucide-react';
 
 export const metadata: Metadata = {
@@ -11,7 +12,7 @@ export const metadata: Metadata = {
 };
 
 export default function QualitySafetyPage() {
-  const iconMap: Record<string, any> = {
+  const iconMap: Record<string, LucideIcon> = {
     shield: Shield,
     award: Award,
     clock: Clock,
@@ -173,7 +174,7 @@ export default function QualitySafetyPage() {
                     <strong>Collaboration between DiCE and specialist partners.</strong>
                   </p>
                   <p className="text-text-grey mb-4">
-                    Successful execution requires coordination between DiCE's engineering interface and partner execution capabilities. Open communication, clear responsibilities, and mutual respect drive project success.
+                    Successful execution requires coordination between DiCE&apos;s engineering interface and partner execution capabilities. Open communication, clear responsibilities, and mutual respect drive project success.
                   </p>
                   <ul className="space-y-2 text-text-grey">
                     <li className="flex items-start">

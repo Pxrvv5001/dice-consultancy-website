@@ -5,7 +5,7 @@ import SectionHeading from '@/components/shared/SectionHeading';
 import CTASection from '@/components/shared/CTASection';
 import Breadcrumbs from '@/components/shared/Breadcrumbs';
 import { getCapabilityBySlug, getRelatedCapabilities } from '@/data/capabilities';
-import { Settings, Cpu, ThermometerSun, Zap } from 'lucide-react';
+import { Settings, Zap } from 'lucide-react';
 
 const capability = getCapabilityBySlug('capex-machineries')!;
 const relatedCapabilities = getRelatedCapabilities('capex-machineries');

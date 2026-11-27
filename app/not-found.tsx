@@ -1,5 +1,6 @@
 import Link from 'next/link';
-import { Home, Search, ArrowLeft } from 'lucide-react';
+import { Home, Search } from 'lucide-react';
+import BackButton from '@/components/shared/BackButton';
 
 export default function NotFound() {
   return (
@@ -13,7 +14,7 @@ export default function NotFound() {
           Page Not Found
         </h2>
         <p className="text-xl text-gray-300 mb-8">
-          The page you're looking for doesn't exist or has been moved.
+          The page you&apos;re looking for doesn&apos;t exist or has been moved.
         </p>
 
         {/* Actions */}
@@ -71,13 +72,7 @@ export default function NotFound() {
 
         {/* Back Button */}
         <div className="mt-8">
-          <button
-            onClick={() => window.history.back()}
-            className="text-gray-400 hover:text-white transition-colors inline-flex items-center space-x-2"
-          >
-            <ArrowLeft className="w-4 h-4" />
-            <span>Go Back</span>
-          </button>
+          <BackButton />
         </div>
       </div>
     </div>

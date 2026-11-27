@@ -21,7 +21,7 @@ export default function TermsPage() {
           <div className="max-w-4xl mx-auto prose prose-lg">
             <h2>Agreement to Terms</h2>
             <p>
-              By accessing or using the DiCE Consultancy website and services, you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, please do not use our website or services.
+              By accessing or using the DiCE Consultancy website and services, you agree to be bound by these Terms of Service (&quot;Terms&quot;). If you do not agree to these Terms, please do not use our website or services.
             </p>
 
             <h2>Description of Services</h2>
@@ -153,7 +153,7 @@ export default function TermsPage() {
               To the fullest extent permitted by law:
             </p>
             <ul>
-              <li>DiCE Consultancy provides services on an "as is" and "as available" basis</li>
+              <li>DiCE Consultancy provides services on an &quot;as is&quot; and &quot;as available&quot; basis</li>
               <li>We make no warranties, express or implied, regarding service availability, quality, or fitness for purpose</li>
               <li>We are not liable for indirect, incidental, consequential, or punitive damages</li>
               <li>Our total liability for any claim shall not exceed the amount paid for services related to that claim</li>
@@ -206,7 +206,7 @@ export default function TermsPage() {
               We reserve the right to modify these Terms at any time. Changes will be effective immediately upon posting to this page. Your continued use of our website after changes constitutes acceptance of the modified Terms.
             </p>
             <p>
-              We will update the "Last Updated" date at the top of this page when changes are made.
+              We will update the &quot;Last Updated&quot; date at the top of this page when changes are made.
             </p>
 
             <h2>Termination</h2>

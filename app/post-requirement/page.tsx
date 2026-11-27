@@ -1,7 +1,6 @@
 "use client";
 
 import { useState, FormEvent, ChangeEvent } from 'react';
-import { Metadata } from 'next';
 import PageHero from '@/components/shared/PageHero';
 import { capabilities } from '@/data/capabilities';
 import { sendRFQEmail } from '@/lib/emailjs';

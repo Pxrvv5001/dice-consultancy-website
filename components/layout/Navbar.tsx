@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
@@ -14,9 +14,14 @@ interface NavbarProps {
   isMobileMenuOpen: boolean;
 }
 
-export default function Navbar({ isScrolled, onMenuToggle, isMobileMenuOpen }: NavbarProps) {
+export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) {
   const pathname = usePathname();
   const [capabilitiesOpen, setCapabilitiesOpen] = useState(false);
+
+  // Close the dropdown after navigating
+  useEffect(() => {
+    setCapabilitiesOpen(false);
+  }, [pathname]);
 
   const isActivePage = (href: string) => {
     if (href === '/') return pathname === '/';
@@ -24,27 +29,18 @@ export default function Navbar({ isScrolled, onMenuToggle, isMobileMenuOpen }: N
   };
 
   return (
-    <nav className="max-width-container container-padding">
+    <nav className="max-width-container container-padding" aria-label="Main navigation">
       <div className="flex items-center justify-between">
         {/* Logo */}
-        <Link href="/" className="flex items-center space-x-3">
-          <div className="relative w-12 h-12 flex-shrink-0">
-            <Image
-              src="/logo/dice-logo.png"
-              alt="DiCE Consultancy Logo"
-              fill
-              className="object-contain"
-              priority
-            />
-          </div>
-          <div className="flex flex-col">
-            <span className="font-bold text-primary-navy text-lg leading-tight">
-              {siteConfig.name}
-            </span>
-            <span className="text-xs text-text-grey leading-tight">
-              {siteConfig.tagline}
-            </span>
-          </div>
+        <Link href="/" className="flex items-center" aria-label={`${siteConfig.name} home`}>
+          <Image
+            src="/logo/dice-logo.png"
+            alt={`${siteConfig.name} - ${siteConfig.tagline}`}
+            width={1280}
+            height={609}
+            className="h-12 sm:h-14 w-auto"
+            priority
+          />
         </Link>
 
         {/* Desktop Navigation */}
@@ -56,8 +52,13 @@ export default function Navbar({ isScrolled, onMenuToggle, isMobileMenuOpen }: N
                   className="relative"
                   onMouseEnter={() => setCapabilitiesOpen(true)}
                   onMouseLeave={() => setCapabilitiesOpen(false)}
+                  onKeyDown={(e) => e.key === 'Escape' && setCapabilitiesOpen(false)}
                 >
                   <button
+                    type="button"
+                    aria-haspopup="true"
+                    aria-expanded={capabilitiesOpen}
+                    onClick={() => setCapabilitiesOpen((open) => !open)}
                     className={`px-4 py-2 rounded-md font-medium transition-colors flex items-center space-x-1 ${
                       isActivePage(item.href)
                         ? 'text-primary-blue bg-light-blue'
@@ -65,25 +66,27 @@ export default function Navbar({ isScrolled, onMenuToggle, isMobileMenuOpen }: N
                     }`}
                   >
                     <span>{item.label}</span>
-                    <ChevronDown className="w-4 h-4" />
+                    <ChevronDown className="w-4 h-4" aria-hidden="true" />
                   </button>
 
                   {/* Mega Menu Dropdown */}
                   {capabilitiesOpen && (
-                    <div className="absolute top-full left-0 mt-2 w-screen max-w-4xl bg-white border border-border-grey rounded-lg shadow-lg p-6 grid grid-cols-2 gap-4">
-                      {item.submenu.map((subitem) => (
-                        <Link
-                          key={subitem.href}
-                          href={subitem.href}
-                          className={`p-3 rounded-md transition-colors ${
-                            pathname === subitem.href
-                              ? 'bg-light-blue text-primary-blue'
-                              : 'hover:bg-light-blue hover:text-primary-blue'
-                          }`}
-                        >
-                          <span className="font-medium">{subitem.label}</span>
-                        </Link>
-                      ))}
+                    <div className="absolute top-full left-0 pt-2 w-[36rem] max-w-[calc(100vw-2rem)]">
+                      <div className="bg-white border border-border-grey rounded-lg shadow-lg p-6 grid grid-cols-2 gap-4">
+                        {item.submenu.map((subitem) => (
+                          <Link
+                            key={subitem.href}
+                            href={subitem.href}
+                            className={`p-3 rounded-md transition-colors ${
+                              pathname === subitem.href
+                                ? 'bg-light-blue text-primary-blue'
+                                : 'hover:bg-light-blue hover:text-primary-blue'
+                            }`}
+                          >
+                            <span className="font-medium">{subitem.label}</span>
+                          </Link>
+                        ))}
+                      </div>
                     </div>
                   )}
                 </div>
@@ -113,14 +116,16 @@ export default function Navbar({ isScrolled, onMenuToggle, isMobileMenuOpen }: N
 
         {/* Mobile Menu Toggle */}
         <button
+          type="button"
           onClick={onMenuToggle}
           className="lg:hidden p-2 text-primary-navy hover:bg-light-blue rounded-md transition-colors"
           aria-label="Toggle menu"
+          aria-expanded={isMobileMenuOpen}
         >
           {isMobileMenuOpen ? (
-            <X className="w-6 h-6" />
+            <X className="w-6 h-6" aria-hidden="true" />
           ) : (
-            <Menu className="w-6 h-6" />
+            <Menu className="w-6 h-6" aria-hidden="true" />
           )}
         </button>
       </div>

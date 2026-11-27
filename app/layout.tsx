@@ -4,6 +4,7 @@ import "./globals.css";
 import { siteConfig } from "@/config/site";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
+import SiteLoader from "@/components/layout/SiteLoader";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -60,8 +61,18 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={manrope.variable}>
+    <html lang="en" className={manrope.variable} suppressHydrationWarning>
+      <head>
+        {/* Hide the loader before first paint if it was already shown this session */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `try{if(sessionStorage.getItem('dice-loader-seen')){document.documentElement.classList.add('loader-seen')}}catch(e){}`,
+          }}
+        />
+      </head>
       <body className="antialiased">
+        <SiteLoader />
+
         {/* Skip to main content link for accessibility */}
         <a href="#main-content" className="skip-to-main">
           Skip to main content

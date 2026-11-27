@@ -117,7 +117,7 @@ export default function SurplusMaterialsPage() {
             <div className="bg-white p-6 rounded-lg">
               <h3 className="font-bold text-primary-navy mb-3">Opportunity</h3>
               <p className="text-text-grey text-sm">
-                One company's surplus is another's requirement. DiCE connects these opportunities rather than defaulting to scrap or disposal.
+                One company&apos;s surplus is another&apos;s requirement. DiCE connects these opportunities rather than defaulting to scrap or disposal.
               </p>
             </div>
           </div>

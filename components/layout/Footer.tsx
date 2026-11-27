@@ -13,25 +13,18 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
           {/* Company Info */}
           <div className="lg:col-span-2">
-            <Link href="/" className="inline-block mb-4">
-              <div className="flex items-center space-x-3">
-                <div className="relative w-12 h-12 flex-shrink-0">
-                  <Image
-                    src="/logo/dice-logo.png"
-                    alt="DiCE Consultancy Logo"
-                    fill
-                    className="object-contain"
-                  />
-                </div>
-                <div className="flex flex-col">
-                  <span className="font-bold text-white text-lg leading-tight">
-                    {siteConfig.name}
-                  </span>
-                  <span className="text-sm text-light-blue leading-tight">
-                    {siteConfig.tagline}
-                  </span>
-                </div>
-              </div>
+            <Link
+              href="/"
+              className="inline-block mb-6 bg-white rounded-lg px-4 py-2"
+              aria-label={`${siteConfig.name} home`}
+            >
+              <Image
+                src="/logo/dice-logo.png"
+                alt={`${siteConfig.name} - ${siteConfig.tagline}`}
+                width={1280}
+                height={609}
+                className="h-14 w-auto"
+              />
             </Link>
             <p className="text-gray-300 mb-6 max-w-md">
               Connecting end customers with capable industrial vendors, specialist engineering partners and reliable execution resources through one coordinated interface.

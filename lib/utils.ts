@@ -1,8 +1,8 @@
-import { type ClassValue, clsx } from "clsx";
+type ClassValue = string | number | false | null | undefined;
 
-// Utility for conditional className joining (if using clsx)
+// Join class names, skipping falsy values
 export function cn(...inputs: ClassValue[]) {
-  return clsx(inputs);
+  return inputs.filter(Boolean).join(" ");
 }
 
 // Scroll to top smoothly
@@ -25,6 +25,7 @@ export const scrollToElement = (elementId: string) => {
 };
 
 // Debounce function for form submissions
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const debounce = <T extends (...args: any[]) => any>(
   func: T,
   wait: number
@@ -38,6 +39,7 @@ export const debounce = <T extends (...args: any[]) => any>(
 };
 
 // Throttle function for scroll events
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
 export const throttle = <T extends (...args: any[]) => any>(
   func: T,
   limit: number

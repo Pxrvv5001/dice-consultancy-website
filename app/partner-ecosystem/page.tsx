@@ -1,5 +1,4 @@
 import { Metadata } from 'next';
-import Link from 'next/link';
 import PageHero from '@/components/shared/PageHero';
 import SectionHeading from '@/components/shared/SectionHeading';
 import CTASection from '@/components/shared/CTASection';
@@ -299,7 +298,7 @@ export default function PartnerEcosystemPage() {
                 <div>
                   <h3 className="font-bold text-primary-navy mb-2">No Hidden Intermediaries</h3>
                   <p className="text-text-grey">
-                    DiCE's role is clear: engineering coordination and quality management. Partner relationships are transparent, not obscured.
+                    DiCE&apos;s role is clear: engineering coordination and quality management. Partner relationships are transparent, not obscured.
                   </p>
                 </div>
               </div>

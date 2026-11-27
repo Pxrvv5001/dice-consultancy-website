@@ -21,7 +21,7 @@ export default function PrivacyPolicyPage() {
           <div className="max-w-4xl mx-auto prose prose-lg">
             <h2>Introduction</h2>
             <p>
-              DiCE Consultancy ("we," "our," or "us") respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
+              DiCE Consultancy (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) respects your privacy and is committed to protecting your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.
             </p>
 
             <h2>Information We Collect</h2>
@@ -82,12 +82,12 @@ export default function PrivacyPolicyPage() {
               Our contact and requirement submission forms use EmailJS, a third-party email service, to deliver your enquiries to us. When you submit a form:
             </p>
             <ul>
-              <li>Your form data is transmitted to EmailJS's servers</li>
+              <li>Your form data is transmitted to EmailJS&apos;s servers</li>
               <li>EmailJS processes and sends the email to our designated email address ({siteConfig.email})</li>
               <li>We do not store form submissions in a database on our website</li>
             </ul>
             <p>
-              EmailJS's privacy practices are governed by their own privacy policy. We recommend reviewing their privacy policy at{' '}
+              EmailJS&apos;s privacy practices are governed by their own privacy policy. We recommend reviewing their privacy policy at{' '}
               <a href="https://www.emailjs.com/legal/privacy-policy/" target="_blank" rel="noopener noreferrer">
                 https://www.emailjs.com/legal/privacy-policy/
               </a>
@@ -164,7 +164,7 @@ export default function PrivacyPolicyPage() {
               Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage you to review their privacy policies.
             </p>
 
-            <h2>Children's Privacy</h2>
+            <h2>Children&apos;s Privacy</h2>
             <p>
               Our services are not directed to individuals under the age of 18. We do not knowingly collect personal information from children. If you believe we have collected information from a child, please contact us immediately.
             </p>
@@ -176,7 +176,7 @@ export default function PrivacyPolicyPage() {
 
             <h2>Changes to This Privacy Policy</h2>
             <p>
-              We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new Privacy Policy on this page and updating the "Last Updated" date. We encourage you to review this Privacy Policy periodically.
+              We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the new Privacy Policy on this page and updating the &quot;Last Updated&quot; date. We encourage you to review this Privacy Policy periodically.
             </p>
 
             <h2>Contact Us</h2>
