@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { Mail, Phone } from 'lucide-react';
+import { Mail } from 'lucide-react';
+import WhatsAppIcon from '@/components/shared/WhatsAppIcon';
 import { siteConfig } from '@/config/site';
 import { footerNavigation } from '@/data/navigation';
 
@@ -38,10 +39,13 @@ export default function Footer() {
                 <span>{siteConfig.email}</span>
               </a>
               <a
-                href={`tel:${siteConfig.phone}`}
+                href={`https://wa.me/${siteConfig.phone.replace(/\D/g, '')}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Chat with us on WhatsApp at ${siteConfig.phone}`}
                 className="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors"
               >
-                <Phone className="w-5 h-5" />
+                <WhatsAppIcon className="w-5 h-5" />
                 <span>{siteConfig.phone}</span>
               </a>
             </div>
