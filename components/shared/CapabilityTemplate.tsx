@@ -33,6 +33,7 @@ export default function CapabilityTemplate({
         subtitle={capability.title}
         title={heroTitle}
         description={capability.fullDescription}
+        backgroundImage={`/images/capabilities/${capability.slug}/background.jpg`}
       />
 
       <section className="section-padding bg-white">

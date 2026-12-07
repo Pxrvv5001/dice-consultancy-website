@@ -1,0 +1,108 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                                                                      ║
+║            🚀 SUPER QUICK IMAGE DOWNLOAD GUIDE 🚀                   ║
+║                                                                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+⚡ FASTEST METHOD - 15 MINUTES TOTAL!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 STEP 1: Go to PEXELS.COM
+   (Free, no signup, commercial use allowed)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 STEP 2: Search & Download (Use These Exact Terms)
+
+1️⃣  Search: "engineering drawing"        → Download → Save as background.jpg
+                                          → Put in: capabilities/engineering-cad/
+
+2️⃣  Search: "metal fabrication"          → Download → Save as background.jpg
+                                          → Put in: capabilities/fabrication/
+
+3️⃣  Search: "cnc machine"                → Download → Save as background.jpg
+                                          → Put in: capabilities/precision-manufacturing/
+
+4️⃣  Search: "industrial machinery"       → Download → Save as background.jpg
+                                          → Put in: capabilities/capex-machineries/
+
+5️⃣  Search: "warehouse industrial"       → Download → Save as background.jpg
+                                          → Put in: capabilities/supply-chain/
+
+6️⃣  Search: "metal recycling"            → Download → Save as background.jpg
+                                          → Put in: capabilities/surplus-materials/
+
+7️⃣  Search: "welding work"               → Download → Save as background.jpg
+                                          → Put in: capabilities/exotic-welding/
+
+8️⃣  Search: "industrial workers"         → Download → Save as background.jpg
+                                          → Put in: capabilities/skilled-manpower/
+
+9️⃣  Search: "clean room laboratory"      → Download → Save as background.jpg
+                                          → Put in: capabilities/controlled-environments/
+
+🔟 Search: "security camera"             → Download → Save as background.jpg
+                                          → Put in: capabilities/technical-support/
+
+1️⃣1️⃣ Search: "factory production"       → Download → Save as background.jpg
+                                          → Put in: capabilities/other-categories/
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📍 STEP 3: Done!
+   Refresh your website and see all 11 backgrounds! 🎉
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 PRO TIPS:
+
+✅ Click "Free Download" on Pexels (choose "Original" size for best quality)
+✅ Each image downloads as something like "pexels-123456.jpg"
+✅ Just rename each to "background.jpg" before moving to folder
+✅ All Pexels images are free for commercial use - no worries!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 ALTERNATIVE SOURCES (If you don't like Pexels images):
+
+• Unsplash.com - Same process, different style
+• Pixabay.com - More variety, same free license
+• Freepik.com - Vector & photos (may need attribution)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📂 FOLDER PATH REMINDER:
+
+c:\Users\HP\Desktop\dice-consultancy-website\public\images\capabilities\
+
+Inside, you'll see 11 folders - one for each capability.
+Put the renamed "background.jpg" in each folder.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✅ CHECKLIST (Print & Track):
+
+[ ] 1. engineering-cad/background.jpg
+[ ] 2. fabrication/background.jpg
+[ ] 3. precision-manufacturing/background.jpg
+[ ] 4. capex-machineries/background.jpg
+[ ] 5. supply-chain/background.jpg
+[ ] 6. surplus-materials/background.jpg
+[ ] 7. exotic-welding/background.jpg
+[ ] 8. skilled-manpower/background.jpg
+[ ] 9. controlled-environments/background.jpg
+[ ] 10. technical-support/background.jpg
+[ ] 11. other-categories/background.jpg
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏱️ TIME ESTIMATE: 10-15 minutes for all 11 images
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎉 THAT'S IT! Super simple!
+
+Need more details? Check: IMAGE-SOURCES-GUIDE.md
+
+╚══════════════════════════════════════════════════════════════════════╝

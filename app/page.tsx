@@ -167,6 +167,7 @@ export default function HomePage() {
                 description={capability.shortDescription}
                 href={`/capabilities/${capability.slug}`}
                 icon={capability.icon}
+                backgroundImage={`/images/capabilities/${capability.slug}/background.jpg`}
               />
             ))}
           </div>

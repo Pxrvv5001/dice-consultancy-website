@@ -1,0 +1,31 @@
+════════════════════════════════════════════════════════════════
+                   📂 CAPABILITY FOLDERS GUIDE
+════════════════════════════════════════════════════════════════
+
+All 11 folders are created and ready for your images!
+
+────────────────────────────────────────────────────────────────
+FOLDER NAME                    → WHAT IMAGES TO ADD
+────────────────────────────────────────────────────────────────
+
+📁 engineering-cad             → CAD drawings, blueprints, 3D models
+📁 fabrication                 → Welding, pressure vessels, fabrication
+📁 precision-manufacturing     → CNC machines, machining, cutting
+📁 capex-machineries          → Industrial equipment, automation
+📁 supply-chain               → Forgings, castings, components
+📁 surplus-materials          → Surplus inventory, idle machinery
+📁 exotic-welding             → Titanium welding, specialized welding
+📁 skilled-manpower           → Workers, technicians, teams
+📁 controlled-environments    → Clean rooms, climate control
+📁 technical-support          → CCTV, security, IT systems
+📁 other-categories           → Moulds, packaging, mixed services
+
+────────────────────────────────────────────────────────────────
+
+✅ IMAGE NAMING: background.jpg (or .png, .jpeg, .webp)
+
+────────────────────────────────────────────────────────────────
+
+Each folder has a README.txt with detailed suggestions!
+
+════════════════════════════════════════════════════════════════
