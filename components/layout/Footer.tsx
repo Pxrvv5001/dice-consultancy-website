@@ -30,10 +30,10 @@ export default function Footer() {
             <p className="text-gray-300 mb-6 max-w-md">
               Connecting end customers with capable industrial vendors, specialist engineering partners and reliable execution resources through one coordinated interface.
             </p>
-            <div className="space-y-3">
+            <div className="space-y-1 md:space-y-3">
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors"
+                className="flex items-center space-x-2 py-2.5 md:py-0 text-gray-300 hover:text-white transition-colors"
               >
                 <Mail className="w-5 h-5" />
                 <span>{siteConfig.email}</span>
@@ -43,7 +43,7 @@ export default function Footer() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Chat with us on WhatsApp at ${siteConfig.phone}`}
-                className="flex items-center space-x-2 text-gray-300 hover:text-white transition-colors"
+                className="flex items-center space-x-2 py-2.5 md:py-0 text-gray-300 hover:text-white transition-colors"
               >
                 <WhatsAppIcon className="w-5 h-5" />
                 <span>{siteConfig.phone}</span>
@@ -54,12 +54,12 @@ export default function Footer() {
           {/* Company Links */}
           <div>
             <h3 className="font-bold text-lg mb-4">Company</h3>
-            <ul className="space-y-2">
+            <ul className="space-y-0 md:space-y-2">
               {footerNavigation.company.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-gray-300 hover:text-white transition-colors"
+                    className="inline-block py-2.5 md:py-0 text-gray-300 hover:text-white transition-colors"
                   >
                     {item.label}
                   </Link>
@@ -68,7 +68,7 @@ export default function Footer() {
               <li>
                 <Link
                   href="/contact"
-                  className="text-gray-300 hover:text-white transition-colors"
+                  className="inline-block py-2.5 md:py-0 text-gray-300 hover:text-white transition-colors"
                 >
                   Contact Us
                 </Link>
@@ -79,12 +79,12 @@ export default function Footer() {
           {/* Capabilities */}
           <div>
             <h3 className="font-bold text-lg mb-4">Capabilities</h3>
-            <ul className="space-y-2">
+            <ul className="space-y-0 md:space-y-2">
               {footerNavigation.capabilities.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-gray-300 hover:text-white transition-colors text-sm"
+                    className="inline-block py-2.5 md:py-0 text-gray-300 hover:text-white transition-colors text-sm"
                   >
                     {item.label}
                   </Link>
@@ -96,12 +96,12 @@ export default function Footer() {
           {/* More Capabilities */}
           <div>
             <h3 className="font-bold text-lg mb-4">More Capabilities</h3>
-            <ul className="space-y-2">
+            <ul className="space-y-0 md:space-y-2">
               {footerNavigation.moreCapabilities.map((item) => (
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-gray-300 hover:text-white transition-colors text-sm"
+                    className="inline-block py-2.5 md:py-0 text-gray-300 hover:text-white transition-colors text-sm"
                   >
                     {item.label}
                   </Link>
@@ -121,7 +121,7 @@ export default function Footer() {
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-gray-400 hover:text-white text-sm transition-colors"
+                className="inline-block py-2.5 md:py-0 text-gray-400 hover:text-white text-sm transition-colors"
               >
                 {item.label}
               </Link>

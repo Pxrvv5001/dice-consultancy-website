@@ -27,8 +27,8 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
   };
 
   return (
-    <div className="xl:hidden fixed inset-0 top-[80px] bg-white z-40 overflow-y-auto">
-      <nav className="container-padding py-6 space-y-2">
+    <div className="xl:hidden fixed inset-0 z-40 bg-white overflow-y-auto overscroll-contain pt-24">
+      <nav className="container-padding py-6 space-y-2" aria-label="Mobile navigation">
         {mainNavigation.map((item) => (
           <div key={item.href}>
             {item.submenu ? (

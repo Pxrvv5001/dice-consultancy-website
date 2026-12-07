@@ -31,23 +31,27 @@ export default function Header() {
   }, [isMobileMenuOpen]);
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? 'bg-white shadow-md py-2'
-          : 'bg-white/95 backdrop-blur-sm py-4'
-      }`}
-    >
-      <Navbar 
-        isScrolled={isScrolled}
-        onMenuToggle={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-        isMobileMenuOpen={isMobileMenuOpen}
-      />
-      
-      <MobileMenu 
+    <>
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          isScrolled || isMobileMenuOpen
+            ? 'bg-white shadow-md py-2'
+            : 'bg-white/95 backdrop-blur-sm py-4'
+        }`}
+      >
+        <Navbar
+          isScrolled={isScrolled}
+          onMenuToggle={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+          isMobileMenuOpen={isMobileMenuOpen}
+        />
+      </header>
+
+      {/* Rendered outside <header>: its backdrop-blur would otherwise become the
+          containing block for this fixed drawer and collapse it to zero height. */}
+      <MobileMenu
         isOpen={isMobileMenuOpen}
         onClose={() => setIsMobileMenuOpen(false)}
       />
-    </header>
+    </>
   );
 }

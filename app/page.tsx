@@ -15,12 +15,12 @@ export default function HomePage() {
         <div className="max-width-container container-padding py-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                 YOU NAME IT.
                 <br />
                 <span className="text-electric-blue">WE CONNECT IT.</span>
               </h1>
-              <p className="text-2xl md:text-3xl font-semibold text-gray-200 mb-6">
+              <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-200 mb-6">
                 Your Requirement. Our Engineering. The Right Partner.
               </p>
               <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
@@ -96,7 +96,7 @@ export default function HomePage() {
               </p>
             </div>
             <div className="mt-12 text-center">
-              <Link href="/about" className="btn-text text-lg">
+              <Link href="/about" className="btn-text text-lg inline-block py-3">
                 Learn More About Us →
               </Link>
             </div>
@@ -135,10 +135,10 @@ export default function HomePage() {
             title="Serving Diverse Industrial Sectors"
             centered
           />
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {industries.map((industry) => (
-              <div key={industry.name} className="card text-center hover:border-primary-blue transition-colors">
-                <h3 className="font-semibold text-primary-navy mb-2">
+              <div key={industry.name} className="card min-w-0 text-center hover:border-primary-blue transition-colors">
+                <h3 className="text-xl font-semibold text-primary-navy mb-2 break-words">
                   {industry.name}
                 </h3>
                 <p className="text-sm text-text-grey">
