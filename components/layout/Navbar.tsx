@@ -44,7 +44,7 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden lg:flex items-center space-x-1">
+        <div className="hidden xl:flex items-center space-x-1">
           {mainNavigation.map((item) => (
             <div key={item.href} className="relative">
               {item.submenu ? (
@@ -59,7 +59,7 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
                     aria-haspopup="true"
                     aria-expanded={capabilitiesOpen}
                     onClick={() => setCapabilitiesOpen((open) => !open)}
-                    className={`px-4 py-2 rounded-md font-medium transition-colors flex items-center space-x-1 ${
+                    className={`px-3 py-2 rounded-md font-medium whitespace-nowrap transition-colors flex items-center space-x-1 ${
                       isActivePage(item.href)
                         ? 'text-primary-blue bg-light-blue'
                         : 'text-deep-navy hover:text-primary-blue hover:bg-light-blue'
@@ -93,7 +93,7 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
               ) : (
                 <Link
                   href={item.href}
-                  className={`px-4 py-2 rounded-md font-medium transition-colors ${
+                  className={`px-3 py-2 rounded-md font-medium whitespace-nowrap transition-colors ${
                     isActivePage(item.href)
                       ? 'text-primary-blue bg-light-blue'
                       : 'text-deep-navy hover:text-primary-blue hover:bg-light-blue'
@@ -118,7 +118,7 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
         <button
           type="button"
           onClick={onMenuToggle}
-          className="lg:hidden p-2 text-primary-navy hover:bg-light-blue rounded-md transition-colors"
+          className="xl:hidden p-2 text-primary-navy hover:bg-light-blue rounded-md transition-colors"
           aria-label="Toggle menu"
           aria-expanded={isMobileMenuOpen}
         >
