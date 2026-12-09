@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Image from 'next/image';
 import { ArrowRight, CheckCircle } from 'lucide-react';
 import { capabilities } from '@/data/capabilities';
 import { companyInfo } from '@/data/company';
@@ -7,14 +8,44 @@ import ServiceCard from '@/components/shared/ServiceCard';
 import CTASection from '@/components/shared/CTASection';
 import SectionHeading from '@/components/shared/SectionHeading';
 
+const heroHighlights = [
+  { title: 'One Customer Interface', text: 'Simplified communication and coordination' },
+  { title: 'Specialist Partner Access', text: 'Connect with verified capabilities' },
+  { title: 'Engineering-Led Coordination', text: 'Technical expertise drives execution' },
+  { title: 'Requirement-Specific Execution', text: 'Tailored solutions for your needs' },
+];
+
 export default function HomePage() {
   return (
     <>
       {/* Hero Section */}
-      <section className="relative min-h-[90vh] flex items-center justify-center bg-gradient-to-br from-primary-navy via-deep-navy to-primary-navy text-white pt-20">
-        <div className="max-width-container container-padding py-20">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
-            <div>
+      <section className="relative min-h-[100svh] flex flex-col overflow-hidden bg-gradient-to-br from-primary-navy via-deep-navy to-primary-navy text-white">
+        {/* Background photo: save the image as public/images/hero/hero-main.jpg.
+            If the file is missing, the navy gradient above shows instead. */}
+        <Image
+          src="/images/hero/hero-main.jpg"
+          alt=""
+          fill
+          priority
+          quality={80}
+          sizes="100vw"
+          className="object-cover object-center"
+        />
+        {/* Text-side scrim: dark behind the copy, fully clear by the right edge so the photo reads properly.
+            On phones the copy spans the full width, so the scrim runs top to bottom instead. */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,27,53,0.88)_0%,rgba(7,27,53,0.7)_30%,rgba(7,27,53,0.18)_62%,rgba(7,27,53,0)_100%)] max-lg:bg-[linear-gradient(180deg,rgba(7,27,53,0.84)_0%,rgba(7,27,53,0.72)_55%,rgba(7,27,53,0.4)_100%)]"
+        />
+        {/* Soft top scrim so the transparent header's links stay readable on the bright sky */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-deep-navy/70 to-transparent"
+        />
+
+        <div className="relative z-10 flex-1 flex items-center">
+          <div className="max-width-container container-padding w-full pt-32 pb-12 lg:pb-16">
+            <div className="max-w-2xl [text-shadow:0_2px_18px_rgba(7,27,53,0.55)]">
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
                 YOU NAME IT.
                 <br />
@@ -42,40 +73,22 @@ export default function HomePage() {
                 </Link>
               </div>
             </div>
-            <div className="hidden lg:block">
-              <div className="bg-white/10 backdrop-blur-sm p-8 rounded-2xl border border-white/20">
-                <h3 className="text-2xl font-bold mb-6">Quick Connect</h3>
-                <div className="space-y-4">
-                  <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-electric-blue flex-shrink-0 mt-1" />
-                    <div>
-                      <p className="font-semibold">One Customer Interface</p>
-                      <p className="text-sm text-gray-300">Simplified communication and coordination</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-electric-blue flex-shrink-0 mt-1" />
-                    <div>
-                      <p className="font-semibold">Specialist Partner Access</p>
-                      <p className="text-sm text-gray-300">Connect with verified capabilities</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-electric-blue flex-shrink-0 mt-1" />
-                    <div>
-                      <p className="font-semibold">Engineering-Led Coordination</p>
-                      <p className="text-sm text-gray-300">Technical expertise drives execution</p>
-                    </div>
-                  </div>
-                  <div className="flex items-start space-x-3">
-                    <CheckCircle className="w-6 h-6 text-electric-blue flex-shrink-0 mt-1" />
-                    <div>
-                      <p className="font-semibold">Requirement-Specific Execution</p>
-                      <p className="text-sm text-gray-300">Tailored solutions for your needs</p>
-                    </div>
+          </div>
+        </div>
+
+        {/* Highlights bar: moved from a side card so the photo is not covered */}
+        <div className="relative z-10 hidden lg:block pb-10">
+          <div className="max-width-container container-padding">
+            <div className="grid grid-cols-4 divide-x divide-white/15 rounded-2xl border border-white/20 bg-deep-navy/50 backdrop-blur-md">
+              {heroHighlights.map((item) => (
+                <div key={item.title} className="flex items-start space-x-3 p-5">
+                  <CheckCircle className="w-6 h-6 text-electric-blue flex-shrink-0 mt-0.5" aria-hidden="true" />
+                  <div>
+                    <p className="font-semibold">{item.title}</p>
+                    <p className="text-sm text-gray-300">{item.text}</p>
                   </div>
                 </div>
-              </div>
+              ))}
             </div>
           </div>
         </div>

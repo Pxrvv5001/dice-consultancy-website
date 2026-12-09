@@ -12,9 +12,11 @@ interface NavbarProps {
   isScrolled: boolean;
   onMenuToggle: () => void;
   isMobileMenuOpen: boolean;
+  /** True while the header is transparent over the home page hero: light text and logo. */
+  overHero?: boolean;
 }
 
-export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) {
+export default function Navbar({ onMenuToggle, isMobileMenuOpen, overHero = false }: NavbarProps) {
   const pathname = usePathname();
   const [capabilitiesOpen, setCapabilitiesOpen] = useState(false);
 
@@ -28,23 +30,36 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
     return pathname.startsWith(href);
   };
 
+  const linkTone = (active: boolean) => {
+    if (overHero) {
+      return active
+        ? 'text-white bg-white/15'
+        : 'text-white/90 hover:text-white hover:bg-white/10';
+    }
+    return active
+      ? 'text-primary-blue bg-light-blue'
+      : 'text-deep-navy hover:text-primary-blue hover:bg-light-blue';
+  };
+
   return (
-    <nav className="max-width-container container-padding" aria-label="Main navigation">
+    <nav className="mx-auto w-full max-w-[1600px] px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
       <div className="flex items-center justify-between">
-        {/* Logo */}
-        <Link href="/" className="flex items-center" aria-label={`${siteConfig.name} home`}>
+        {/* Logo: the transparent PNG, shown as a white silhouette over the hero photo */}
+        <Link href="/" className="flex shrink-0 items-center" aria-label={`${siteConfig.name} home`}>
           <Image
             src="/logo/dice-logo.png"
             alt={`${siteConfig.name} - ${siteConfig.tagline}`}
             width={1280}
             height={609}
-            className="h-12 sm:h-14 w-auto"
+            className={`h-14 sm:h-16 min-[1360px]:h-14 min-[1440px]:h-16 min-[1600px]:h-[4.5rem] w-auto max-w-none shrink-0 transition-[filter] duration-300 ${
+              overHero ? 'brightness-0 invert' : ''
+            }`}
             priority
           />
         </Link>
 
         {/* Desktop Navigation */}
-        <div className="hidden xl:flex items-center space-x-1">
+        <div className="hidden min-[1360px]:flex items-center space-x-1">
           {mainNavigation.map((item) => (
             <div key={item.href} className="relative">
               {item.submenu ? (
@@ -59,11 +74,9 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
                     aria-haspopup="true"
                     aria-expanded={capabilitiesOpen}
                     onClick={() => setCapabilitiesOpen((open) => !open)}
-                    className={`px-3 py-2 rounded-md font-medium whitespace-nowrap transition-colors flex items-center space-x-1 ${
+                    className={`px-3 py-2 rounded-md font-medium whitespace-nowrap transition-colors flex items-center space-x-1 ${linkTone(
                       isActivePage(item.href)
-                        ? 'text-primary-blue bg-light-blue'
-                        : 'text-deep-navy hover:text-primary-blue hover:bg-light-blue'
-                    }`}
+                    )}`}
                   >
                     <span>{item.label}</span>
                     <ChevronDown className="w-4 h-4" aria-hidden="true" />
@@ -80,7 +93,7 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
                             className={`p-3 rounded-md transition-colors ${
                               pathname === subitem.href
                                 ? 'bg-light-blue text-primary-blue'
-                                : 'hover:bg-light-blue hover:text-primary-blue'
+                                : 'text-deep-navy hover:bg-light-blue hover:text-primary-blue'
                             }`}
                           >
                             <span className="font-medium">{subitem.label}</span>
@@ -93,11 +106,9 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
               ) : (
                 <Link
                   href={item.href}
-                  className={`px-3 py-2 rounded-md font-medium whitespace-nowrap transition-colors ${
+                  className={`px-3 py-2 rounded-md font-medium whitespace-nowrap transition-colors ${linkTone(
                     isActivePage(item.href)
-                      ? 'text-primary-blue bg-light-blue'
-                      : 'text-deep-navy hover:text-primary-blue hover:bg-light-blue'
-                  }`}
+                  )}`}
                 >
                   {item.label}
                 </Link>
@@ -118,7 +129,11 @@ export default function Navbar({ onMenuToggle, isMobileMenuOpen }: NavbarProps) 
         <button
           type="button"
           onClick={onMenuToggle}
-          className="xl:hidden p-2 text-primary-navy hover:bg-light-blue rounded-md transition-colors"
+          className={`min-[1360px]:hidden p-2 rounded-md transition-colors ${
+            overHero
+              ? 'text-white hover:bg-white/10'
+              : 'text-primary-navy hover:bg-light-blue'
+          }`}
           aria-label="Toggle menu"
           aria-expanded={isMobileMenuOpen}
         >
