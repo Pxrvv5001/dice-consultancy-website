@@ -2,7 +2,7 @@ export const siteConfig = {
   name: "DiCE Consultancy",
   tagline: "You Name It. We Connect It.",
   description: "DiCE Consultancy connects end customers with capable industrial vendors, specialist engineering partners and reliable execution resources through one coordinated interface.",
-  url: "https://diceconsultancy.com", // Update with actual domain
+  url: "https://dicec.net",
   email: "dice.ec.2020@gmail.com",
   phone: "+91-7203050180",
   

@@ -1,6 +1,19 @@
 import emailjs from '@emailjs/browser';
 import type { ContactFormData, RFQFormData } from '@/types/contact';
 
+// In development, append the real failure reason to the user-facing message.
+// Production visitors only ever see the generic message.
+const withDevDetail = (message: string, error: unknown): string => {
+  if (process.env.NODE_ENV === 'production') return message;
+  const detail =
+    error instanceof Error
+      ? error.message
+      : typeof error === 'object' && error !== null
+        ? JSON.stringify(error)
+        : String(error);
+  return `${message} [dev detail: ${detail}]`;
+};
+
 // Initialize EmailJS with public key
 const initEmailJS = () => {
   const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
@@ -57,7 +70,7 @@ export const sendContactEmail = async (formData: ContactFormData): Promise<{ suc
     console.error('EmailJS Error:', error);
     return {
       success: false,
-      message: 'We encountered an issue submitting your form. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180.'
+      message: withDevDetail('We encountered an issue submitting your form. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180.', error)
     };
   }
 };
@@ -122,7 +135,7 @@ Note: If you have technical drawings or supporting documents, please send them t
     console.error('EmailJS Error:', error);
     return {
       success: false,
-      message: 'We encountered an issue submitting your requirement. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180.'
+      message: withDevDetail('We encountered an issue submitting your requirement. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180.', error)
     };
   }
 };
