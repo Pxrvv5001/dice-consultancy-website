@@ -70,7 +70,7 @@ export const sendContactEmail = async (formData: ContactFormData): Promise<{ suc
     console.error('EmailJS Error:', error);
     return {
       success: false,
-      message: withDevDetail('We encountered an issue submitting your form. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180.', error)
+      message: withDevDetail('We encountered an issue submitting your form. Please contact us directly at info@dicec.net or call +91-7203050180.', error)
     };
   }
 };
@@ -126,7 +126,7 @@ Our team will contact you at ${formData.from_email} within 24-48 business hours.
 
 Reference: ${timestamp}
 
-Note: If you have technical drawings or supporting documents, please send them to dice.ec.2020@gmail.com with your reference number.`
+Note: If you have technical drawings or supporting documents, please send them to info@dicec.net with your reference number.`
       };
     } else {
       throw new Error('Failed to send email');
@@ -135,7 +135,7 @@ Note: If you have technical drawings or supporting documents, please send them t
     console.error('EmailJS Error:', error);
     return {
       success: false,
-      message: withDevDetail('We encountered an issue submitting your requirement. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180.', error)
+      message: withDevDetail('We encountered an issue submitting your requirement. Please contact us directly at info@dicec.net or call +91-7203050180.', error)
     };
   }
 };

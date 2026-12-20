@@ -118,7 +118,7 @@ This project uses EmailJS for form submissions. Follow these steps to set it up:
 <p><em>This email was sent from the DiCE Consultancy contact form.</em></p>
 ```
 
-5. Set **To Email**: dice.ec.2020@gmail.com
+5. Set **To Email**: info@dicec.net
 6. Set **Reply To**: {{from_email}}
 7. Save and note the **Template ID**
 
@@ -163,7 +163,7 @@ This project uses EmailJS for form submissions. Follow these steps to set it up:
 <p><em>This email was sent from the DiCE Consultancy requirement submission form.</em></p>
 ```
 
-3. Set **To Email**: dice.ec.2020@gmail.com
+3. Set **To Email**: info@dicec.net
 4. Set **Reply To**: {{from_email}}
 5. Save and note the **Template ID**
 
@@ -367,7 +367,7 @@ dice-consultancy/
 
 1. Ensure EmailJS is configured correctly
 2. Fill out the contact form at `/contact`
-3. Check if email is received at dice.ec.2020@gmail.com
+3. Check if email is received at info@dicec.net
 4. Fill out the RFQ form at `/post-requirement`
 5. Verify email delivery
 
@@ -402,7 +402,7 @@ Or use Chrome DevTools → Lighthouse tab
 ## 📧 Contact Information
 
 **Company**: DiCE Consultancy  
-**Email**: dice.ec.2020@gmail.com  
+**Email**: info@dicec.net  
 **Phone**: +91-7203050180  
 **Tagline**: You Name It. We Connect It.
 

@@ -1,0 +1,17 @@
+════════════════════════════════════════════════════════════════
+   📸 SAVE YOUR DICE ROUTE COMPARISON IMAGE HERE
+════════════════════════════════════════════════════════════════
+
+Save your image (the one showing "Traditional Route" vs "DiCE Route") as:
+
+📁 Filename: dice-route-comparison.jpg
+📁 Location: THIS FOLDER (public/images/hero/)
+
+The image shows:
+- Traditional Route (top): Customer → Money → Small Vendor
+- DiCE Route (bottom): Customer → DiCE (No Commission) → Small Vendor
+- "Give Us One Opportunity, Let Our Performance Create Trust"
+
+This will replace the four feature boxes on the homepage.
+
+════════════════════════════════════════════════════════════════

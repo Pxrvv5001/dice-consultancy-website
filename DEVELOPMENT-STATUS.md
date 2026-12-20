@@ -287,7 +287,7 @@ Throughout development, we maintained:
    - [ ] Images optimized for web
 
 3. **Content Review**
-   - [ ] Email address verified: dice.ec.2020@gmail.com
+   - [ ] Email address verified: info@dicec.net
    - [ ] Phone number verified: +91-7203050180
    - [ ] Company name correct throughout
    - [ ] All capability descriptions accurate
@@ -336,7 +336,7 @@ Throughout development, we maintained:
 ## 📞 Support Information
 
 **Company Contact:**
-- Email: dice.ec.2020@gmail.com
+- Email: info@dicec.net
 - Phone: +91-7203050180
 
 **Website Purpose:**

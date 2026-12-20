@@ -1,19 +1,12 @@
 import Link from 'next/link';
 import Image from 'next/image';
-import { ArrowRight, CheckCircle } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { capabilities } from '@/data/capabilities';
 import { companyInfo } from '@/data/company';
 import { industries } from '@/data/industries';
 import ServiceCard from '@/components/shared/ServiceCard';
 import CTASection from '@/components/shared/CTASection';
 import SectionHeading from '@/components/shared/SectionHeading';
-
-const heroHighlights = [
-  { title: 'One Customer Interface', text: 'Simplified communication and coordination' },
-  { title: 'Specialist Partner Access', text: 'Connect with verified capabilities' },
-  { title: 'Engineering-Led Coordination', text: 'Technical expertise drives execution' },
-  { title: 'Requirement-Specific Execution', text: 'Tailored solutions for your needs' },
-];
 
 export default function HomePage() {
   return (
@@ -46,15 +39,12 @@ export default function HomePage() {
         <div className="relative z-10 flex-1 flex items-center">
           <div className="max-width-container container-padding w-full pt-32 pb-12 lg:pb-16">
             <div className="max-w-2xl [text-shadow:0_2px_18px_rgba(7,27,53,0.55)]">
-              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold mb-6 leading-tight">
-                YOU NAME IT.
-                <br />
-                <span className="text-electric-blue">WE CONNECT IT.</span>
+              <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight">
+                <span className="block mb-2">Bridging the Gap.</span>
+                <span className="block mb-2">Sharing the Value.</span>
+                <span className="block" style={{ color: '#35D6E8' }}>Winning Together.</span>
               </h1>
-              <p className="text-xl sm:text-2xl md:text-3xl font-semibold text-gray-200 mb-6">
-                Your Requirement. Our Engineering. The Right Partner.
-              </p>
-              <p className="text-lg md:text-xl text-gray-300 mb-8 leading-relaxed">
+              <p className="text-lg md:text-xl text-gray-300 mb-8 mt-6 leading-relaxed">
                 DiCE Consultancy connects end customers with capable industrial vendors, specialist engineering partners and reliable execution resources through one coordinated interface.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -76,19 +66,18 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Highlights bar: moved from a side card so the photo is not covered */}
-        <div className="relative z-10 hidden lg:block pb-10">
+        {/* DiCE Route Comparison Image */}
+        <div className="relative z-10 pb-6 sm:pb-8 lg:pb-10">
           <div className="max-width-container container-padding">
-            <div className="grid grid-cols-4 divide-x divide-white/15 rounded-2xl border border-white/20 bg-deep-navy/50 backdrop-blur-md">
-              {heroHighlights.map((item) => (
-                <div key={item.title} className="flex items-start space-x-3 p-5">
-                  <CheckCircle className="w-6 h-6 text-electric-blue flex-shrink-0 mt-0.5" aria-hidden="true" />
-                  <div>
-                    <p className="font-semibold">{item.title}</p>
-                    <p className="text-sm text-gray-300">{item.text}</p>
-                  </div>
-                </div>
-              ))}
+            <div className="relative w-full rounded-lg sm:rounded-xl lg:rounded-2xl overflow-hidden shadow-2xl border border-white/20 bg-white">
+              <Image
+                src="/images/hero/100.jpg"
+                alt="DiCE Route vs Traditional Route - No commission from customer"
+                width={1920}
+                height={600}
+                className="w-full h-auto"
+                priority
+              />
             </div>
           </div>
         </div>

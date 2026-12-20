@@ -398,7 +398,7 @@ export default function PostRequirementPage() {
             <div className="card">
               <h2 className="text-2xl font-bold text-primary-navy mb-4">Supporting Documents</h2>
               <p className="text-text-grey mb-6">
-                You can select files here. Note: Please email technical drawings and large files directly to <a href="mailto:dice.ec.2020@gmail.com" className="text-primary-blue hover:underline font-medium">dice.ec.2020@gmail.com</a> with your reference number after submission.
+                You can select files here. Note: Please email technical drawings and large files directly to <a href="mailto:info@dicec.net" className="text-primary-blue hover:underline font-medium">info@dicec.net</a> with your reference number after submission.
               </p>
               
               <div>

@@ -180,7 +180,7 @@ The following are **explicitly excluded** from this project:
 2. Official company logo files will be provided
 3. Client will provide or approve high-quality industrial imagery
 4. Client will configure EmailJS service with appropriate templates
-5. Client has access to email account: dice.ec.2020@gmail.com
+5. Client has access to email account: info@dicec.net
 6. Website will be deployed on Vercel, Netlify, or similar static hosting platform
 7. Domain name and DNS configuration handled separately
 8. SSL certificate managed by hosting platform
@@ -575,7 +575,7 @@ The following are **explicitly excluded** from this project:
 
 **Requirements**:
 - Company name and introduction
-- Email: dice.ec.2020@gmail.com (clickable mailto: link)
+- Email: info@dicec.net (clickable mailto: link)
 - Phone: +91-7203050180 (clickable tel: link)
 - Functional contact form (see FR-FORM-001)
 - "Post Your Requirement" CTA
@@ -783,7 +783,7 @@ The following are **explicitly excluded** from this project:
   
 - **IF EmailJS does NOT reliably support attachments**:
   - Allow file selection for UX
-  - Display clear message: "Files selected. Please email attachments separately to dice.ec.2020@gmail.com or mention them in your requirement description."
+  - Display clear message: "Files selected. Please email attachments separately to info@dicec.net or mention them in your requirement description."
   - Never falsely report successful attachment delivery
 
 **Success Message**:
@@ -796,12 +796,12 @@ Our team will contact you at [email] within 24-48 business hours.
 
 Reference: [timestamp or ID]
 
-[If attachments not sent]: Please send any technical drawings or supporting documents to dice.ec.2020@gmail.com with your reference number."
+[If attachments not sent]: Please send any technical drawings or supporting documents to info@dicec.net with your reference number."
 ```
 
 **Error Handling**:
 - Network errors: "Unable to submit your requirement. Please check your internet connection and try again."
-- EmailJS errors: "We encountered an issue submitting your form. Please contact us directly at dice.ec.2020@gmail.com or call +91-7203050180."
+- EmailJS errors: "We encountered an issue submitting your form. Please contact us directly at info@dicec.net or call +91-7203050180."
 - Validation errors: Specific field-level messages
 - File errors: "File [filename] exceeds 10MB limit" or "Only PDF, DWG, DXF, STEP, and image files are allowed"
 
@@ -836,7 +836,7 @@ Reference: [timestamp or ID]
   - `NEXT_PUBLIC_EMAILJS_PUBLIC_KEY`
 - Never hardcode credentials in code
 - Support separate templates for contact and RFQ forms
-- Recipient email configured in EmailJS dashboard: dice.ec.2020@gmail.com
+- Recipient email configured in EmailJS dashboard: info@dicec.net
 - Visitor cannot modify destination email
 
 **Acceptance Criteria**:
@@ -1787,7 +1787,7 @@ dice-consultancy/
    - Submit button disabled
    - Loading state shown
    - EmailJS service called
-   - Email sent to dice.ec.2020@gmail.com
+   - Email sent to info@dicec.net
    - Success/error message displayed
    - Form reset on success or preserved on error
 
@@ -2040,7 +2040,7 @@ npm run build
 - [ ] Form resets on success
 - [ ] Duplicate submission prevention works
 - [ ] EmailJS integration sends email
-- [ ] Email received at dice.ec.2020@gmail.com
+- [ ] Email received at info@dicec.net
 - [ ] Email contains all submitted data
 - [ ] Email template formatting correct
 
@@ -2561,7 +2561,7 @@ npm run build
 
 1. **Content**: The 8-page DiCE Consultancy Capability Catalogue is complete and accurate
 2. **Assets**: Official logo and approved imagery will be provided or sourced
-3. **Email**: dice.ec.2020@gmail.com is active and monitored
+3. **Email**: info@dicec.net is active and monitored
 4. **EmailJS**: Client will configure EmailJS account or provide credentials
 5. **Hosting**: Client has or will create account on Vercel/Netlify or similar
 6. **Domain**: Domain name will be provided or purchased separately
@@ -2639,7 +2639,7 @@ npm run build
 
 **Company**: DiCE Consultancy  
 **Tagline**: You Name It. We Connect It.  
-**Email**: dice.ec.2020@gmail.com  
+**Email**: info@dicec.net  
 **Phone**: +91-7203050180  
 **Website**: [To be configured]
 
